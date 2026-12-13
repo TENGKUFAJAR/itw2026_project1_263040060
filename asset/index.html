@@ -3,9 +3,84 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Tengku Fajar-Portfolio</title>
+
 </head>
+     <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+     <link rel="stylesheet" href="css/style.css">
+</head>
+
 <body>
+     <!-- 1. HEADER & NAVIGATION -->
+
+  <header class="site-header">
+    <nav class="site-nav" aria-label="Navigasi utama">
+      <a class="logo" href="#Home" aria-label="Kembali ke beranda">TF<span class="logo-accent">.</span></a>
+      <ul class="nav-links">
+        <li><a href="#Home">Home</a></li>
+        <li><a href="#About">About</a></li>
+        <li><a href="#Project">Project</a></li>
+        <li><a href="#Contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!--2. KONTEN UTAMA-->
+
+  <main>
+
+    <!--2.1 HOME SECTION-->
     
+    <section id="Home" class="hero-section" aria-labelledby="beranda-judul">
+      <header class="hero-copy">
+        <p class="eyebrow">junior developer</p>
+        <h1 id="beranda-judul" class="hero-title">Welcome to My Portfolio</h1>
+        <p class="hero-lead">Halo, Tengku Solehan Fajar Padillah. Saya sedang mengenal HTML, CSS, dan cara menyusun halaman web yang mudah dibaca. Ini adalah kumpulan latihan dan proses belajar saya.</p>
+        <nav class="hero-actions" aria-label="Tautan utama">
+          <a class="button-link" href="#Project">Lihat proyek</a>
+          <a class="text-link" href="#Contact">Hubungi saya →</a>
+        </nav>
+      </header>
+      <figure class="profile-photo">
+        <img src="" alt="foto profil" width="600" height="720">
+        <figcaption>Mahasiswa Informatika · Semester 1</figcaption>
+      </figure>
+    </section>
+
+    <!--2.2 ABOUT SECTION-->
+
+    <section id="About" class="content-section" aria-labelledby="tentang-judul">
+      <p class="eyebrow">Tentang saya</p>
+      <h2 id="tentang-judul" class="section-title">Perjalanan belajar saya baru dimulai</h2>
+      <ul class="about-grid" aria-label="Ringkasan profil">
+        <li class="about-card about-copy">
+          <h3>Kenalan dengan saya</h3>
+          <p>Saya Tengku Solehan Fajar Padillah Saya tertarik memahami bagaimana sebuah halaman web dibuat, dari susunan teks hingga warna dan tata letaknya.</p>
+          <p>Saat ini saya masih belajar konsep dasarnya. Saya mencoba menulis HTML yang terstruktur, memberi tampilan dengan CSS, lalu memeriksa hasilnya langsung di browser. Setiap latihan membantu saya mengenali kesalahan dan memperbaikinya sedikit demi sedikit.</p>
+        </li>
+        <li class="about-card stat-card">
+          <strong class="stat-number">01</strong>
+          <p>semester yang sedang saya jalani</p>
+          <p>Fokus saya sekarang: memahami dasar sebelum melangkah ke materi yang lebih lanjut.</p>
+        </li>
+      </ul>
+    </section>
+
+    <!--2.3 KEAHLIAN SECTION-->
+
+    <section id="Keahlian" class="skills-section" aria-labelledby="keahlian-judul">
+      <p class="eyebrow">Keahlian</p>
+      <h2 id="keahlian-judul" class="section-title">Materi yang sedang saya pelajari</h2>
+      <ul class="skills-list">
+        <li class="skill-card"><span class="skill-number">01</span><h3>Struktur HTML</h3><p>Menggunakan judul, paragraf, tautan, gambar, dan elemen semantik untuk menyusun isi halaman.</p></li>
+        <li class="skill-card"><span class="skill-number">02</span><h3>Dasar CSS</h3><p>Mencoba warna, ukuran teks, jarak, border, dan Flexbox agar elemen halaman tersusun rapi.</p></li>
+        <li class="skill-card"><span class="skill-number">03</span><h3>Logika Pemrograman</h3><p>Berlatih memahami urutan instruksi dan memecah masalah menjadi langkah-langkah kecil.</p></li>
+        <li class="skill-card"><span class="skill-number">04</span><h3>Latihan dan Evaluasi</h3><p>Mengedit file di VS Code, membuka hasilnya di browser, lalu memperbaiki bagian yang belum sesuai.</p></li>
+      </ul>
+    </section>
+
+</body>
+</html>
+
 </body>
 </html>
