@@ -3,19 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tengku Fajar-Portfolio</title>
-
+    <title>Tengku Fajar | Portfolio</title>
 </head>
-     <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
-     <link rel="stylesheet" href="css/style.css">
-</head>
-
+    
 <body>
+  
      <!-- 1. HEADER & NAVIGATION -->
 
   <header class="site-header">
     <nav class="site-nav" aria-label="Navigasi utama">
-      <a class="logo" href="#Home" aria-label="Kembali ke beranda">TF<span class="logo-accent">.</span></a>
+      <a class="logo" href="#Home" aria-label="Kembali ke beranda">TF<span>.</span></a>
       <ul class="nav-links">
         <li><a href="#Home">Home</a></li>
         <li><a href="#About">About</a></li>
@@ -31,10 +28,10 @@
 
     <!--2.1 HOME SECTION-->
     
-    <section id="Home" class="hero-section" aria-labelledby="beranda-judul">
+    <section id="Home">
       <header class="hero-copy">
         <p class="eyebrow">junior developer</p>
-        <h1 id="beranda-judul" class="hero-title">Welcome to My Portfolio</h1>
+        <h1>Welcome to My Portfolio</h1>
         <p class="hero-lead">Halo, Tengku Solehan Fajar Padillah. Saya sedang mengenal HTML, CSS, dan cara menyusun halaman web yang mudah dibaca. Ini adalah kumpulan latihan dan proses belajar saya.</p>
         <nav class="hero-actions" aria-label="Tautan utama">
           <a class="button-link" href="#Project">Lihat proyek</a>
@@ -50,7 +47,7 @@
     <!--2.2 ABOUT SECTION-->
 
     <section id="About" class="content-section" aria-labelledby="tentang-judul">
-      <p class="eyebrow">Tentang saya</p>
+      <p class="eyebrow">About</p>
       <h2 id="tentang-judul" class="section-title">Perjalanan belajar saya baru dimulai</h2>
       <ul class="about-grid" aria-label="Ringkasan profil">
         <li class="about-card about-copy">
@@ -66,19 +63,16 @@
       </ul>
     </section>
 
-    <!--2.3 KEAHLIAN SECTION-->
 
-    <section id="Keahlian" class="skills-section" aria-labelledby="keahlian-judul">
-      <p class="eyebrow">Keahlian</p>
-      <h2 id="keahlian-judul" class="section-title">Materi yang sedang saya pelajari</h2>
-      <ul class="skills-list">
-        <li class="skill-card"><span class="skill-number">01</span><h3>Struktur HTML</h3><p>Menggunakan judul, paragraf, tautan, gambar, dan elemen semantik untuk menyusun isi halaman.</p></li>
-        <li class="skill-card"><span class="skill-number">02</span><h3>Dasar CSS</h3><p>Mencoba warna, ukuran teks, jarak, border, dan Flexbox agar elemen halaman tersusun rapi.</p></li>
-        <li class="skill-card"><span class="skill-number">03</span><h3>Logika Pemrograman</h3><p>Berlatih memahami urutan instruksi dan memecah masalah menjadi langkah-langkah kecil.</p></li>
-        <li class="skill-card"><span class="skill-number">04</span><h3>Latihan dan Evaluasi</h3><p>Mengedit file di VS Code, membuka hasilnya di browser, lalu memperbaiki bagian yang belum sesuai.</p></li>
+   <section id="project" class="content-section" aria-labelledby="project-judul">
+      <p class="eyebrow">Latihan yang pernah dibuat</p>
+      <h2 id="project-judul" class="section-title">Project kecil dari proses belajar</h2>
+      <ul class="project-grid">
+        <li class="project-card">
+          <img class="project-image" src="img/project-kopi.svg" alt="Tampilan mockup website kedai Kopi Senja" width="640" height="420" loading="lazy">
+          <section class="project-content"><p class="project-category">Latihan HTML &amp; CSS</p><h3>project2</h3><p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Expedita, reiciendis modi! Rerum deserunt quod veniam explicabo animi voluptatibus molestiae placeat!</p><p><strong>Yang dipelajari:</strong> menyusun beberapa bagian halaman, menambahkan gambar, dan mengatur jarak dengan CSS.</p><a class="project-link" href="../project2/index.html">Lihat halaman latihan →</a></section>
+        </li>
       </ul>
-    </section>
-
 </body>
 </html>
 
