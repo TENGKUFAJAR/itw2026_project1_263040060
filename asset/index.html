@@ -77,16 +77,26 @@
 
       <!--2.4 CONTACT SECTION-->
 
-      <section id="contact" class="content-section" aria-labelledby="contact-judul">
-      <article class="contact-panel">
+       <section id="contact" class="content-section"       aria-labelledby="contact-judul">
+        <article class="contact-panel">
         <header class="contact-copy">
           <p class="eyebrow">contact me</p>
           <h2 id="contact-judul" class="contact-title">Memiliki ide website?</h2>
-          <p>Saya senang menerima masukan, pertanyaan, atau saran untuk bisa memberi tau saya di email atau media sosial yang tertera.</p>
+          <p>Saya senang menerima masukan, pertanyaan, atau saran.jika ada yang ingin disampaikan,bisa memberi tau saya di email atau media sosial yang tertera.</p>
         </header>
+
+          <form class="contact-form" action="#" method="post">
+          <label class="form-label" for="nama">Nama</label>
+          <input class="form-control" id="nama" name="nama" type="text" autocomplete="name" placeholder="Nama Anda" required>
+          <label class="form-label" for="email">Email</label>
+          <input class="form-control" id="email" name="email" type="email" autocomplete="email" placeholder="nama@email.com" required>
+          <label class="form-label" for="pesan">Pesan</label>
+          <textarea class="form-control" id="pesan" name="pesan" rows="5" placeholder="Ceritakan proyek Anda" required></textarea>
+          <button class="button-link form-submit" type="submit">Kirim pesan</button>
+         </form>
+
         </article>
-      </section>
+       </section>
 
-
-</body>
+ </body>
 </html>
