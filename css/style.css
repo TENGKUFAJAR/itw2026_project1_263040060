@@ -1,0 +1,50 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+.site-header {
+  background: #ffffff;
+  border-bottom: 1px solid #dde2e8;
+}
+
+.site-nav,
+.footer-inner {
+  max-width: 1180px;
+  margin: auto;
+}
+
+.site-nav {
+  padding: 18px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  color: #13233a;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.hero-section {
+  max-width: 1180px;
+  margin: auto;
+  padding: 70px 16px;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
