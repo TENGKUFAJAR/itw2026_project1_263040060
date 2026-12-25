@@ -4,8 +4,26 @@
   box-sizing: border-box;
 }
 
+body{
+  background: #13233a;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #13233a;
+  text-decoration: none;
+}
+
+.logo-accent {
+  color: #ed9f47;
+}
+
 
 .site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
   background: #ffffff;
   border-bottom: 1px solid #dde2e8;
 }
@@ -39,6 +57,11 @@
   text-decoration: none;
 }
 
+h1{
+  font-family: "Metal Mania", system-ui;
+  font-size: 100px;
+}
+
 .hero-section {
   max-width: 1180px;
   margin: auto;
@@ -47,4 +70,86 @@
   align-items: center;
   gap: 40px;
   flex-wrap: wrap;
+}
+
+.hero-copy {
+  flex: 1 1 520px;
+}
+
+.eyebrow {
+  color: #93c5fd;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.hero-title {
+  font-family: "Space Grotesk", Inter, Arial, sans-serif;
+  font-size: clamp(2.6rem, 7vw, 5.2rem);
+  line-height: 1.08;
+  letter-spacing: -0.05em;
+  color: #f8fafc;
+  margin: 12px 0 20px;
+}
+
+.hero-lead {
+  max-width: 610px;
+  font-size: 1.12rem;
+  color: #dbeafe;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+  margin-top: 28px;
+}
+
+.button-link,
+.text-link {
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.button-link {
+  display: inline-block;
+  border: 0;
+  background: #3157a3;
+  color: #ffffff;
+  border-radius: 6px;
+  padding: 13px 22px;
+  font: inherit;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.text-link {
+  color: #bfdbfe;
+  padding: 13px 0;
+}
+
+.profile-photo {
+  flex: 1 1 360px;
+  max-width: 420px;
+  margin: 0;
+  text-align: center;
+}
+
+.profile-photo img {
+  display: block;
+  width: min(100%, 350px);
+  height: auto;
+  margin: 0 auto;
+  object-fit: cover;
+  border: 8px solid #ffffff;
+  box-shadow: 14px 14px 0 #ed9f47;
+  border-radius:50%
+}
+
+.profile-photo figcaption {
+  margin-top: 20px;
+  color: #e2e8f0;
+  font-size: 0.95rem;
+  font-weight: 700;
 }
