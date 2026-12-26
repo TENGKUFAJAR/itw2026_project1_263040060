@@ -134,6 +134,7 @@ h1{
   max-width: 420px;
   margin: 0;
   text-align: center;
+  transform: translateY(-20px);
 }
 
 .profile-photo img {
@@ -152,4 +153,45 @@ h1{
   color: #e2e8f0;
   font-size: 0.95rem;
   font-weight: 700;
+}
+
+.content-section {
+  max-width: 1180px;
+  margin: auto;
+  padding: 82px 16px;
+}
+
+.section-title {
+  font-size:55px;
+  line-height: 1.15;
+  color: #f8fafc;
+}
+
+.about-grid {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.about-card {
+  border-radius: 10px;
+  padding: 28px;
+}
+
+.about-copy {
+  flex: 1.6 1 420px;
+  border: 1px solid rgba(226, 232, 240, 0.35);
+  background: rgba(15, 23, 42, 0.78);
+}
+
+.stat-card {
+  flex: 0.7 1 220px;
+  background: #3157a3;
+  color: #ffffff;
+}
+
+.stat-number {
+  display: block;
+  font-size: 4.5rem;
+  line-height: 1;
 }
