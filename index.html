@@ -43,7 +43,7 @@
         </nav>
       </header>
       <figure class="profile-photo">
-        <img src="" alt="foto profil" width="600" height="720">
+        <img src="img/profile-placeholder.jpeg" alt="foto profil" width="600" height="720">
         <figcaption>Mahasiswa Teknik Informatika</figcaption>
       </figure>
     </section>
@@ -71,15 +71,80 @@
     <!--2.3 PROJECT SECTION-->
 
    <section id="Project" class="content-section" aria-labelledby="project-judul">
-      <p class="eyebrow">Latihan yang pernah dibuat</p>
+      <p class="eyebrow">MY PROJECT</p>
       <h2 id="project-judul" class="section-title">Project kecil dari proses belajar</h2>
-      <ul class="project-grid">
+      <br>
+
+     <ul class="project-grid">
         <li class="project-card">
-          <img class="project-image" src="" alt="Tampilan mockup website kedai Kopi Senja" width="640" height="420" loading="lazy">
-          <section class="project-content"><p class="project-category">Latihan HTML &amp; CSS</p><h3>project2</h3><p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Expedita, reiciendis modi! Rerum deserunt quod veniam explicabo animi voluptatibus molestiae placeat!</p><p><strong>Yang dipelajari:</strong> menyusun beberapa bagian halaman, menambahkan gambar, dan mengatur jarak dengan CSS.</p><a class="project-link" href="../project2/index.html">Lihat halaman latihan →</a></section>
+          <a class="project-preview" href="#lightbox-kopi" aria-label="Perbesar mockup Kopi Senja">
+            <img class="project-image" src="img/project-kopi.svg" alt="Mockup website kedai Kopi Senja" width="640" height="420" loading="lazy">
+          </a>
+          <section class="project-content">
+            <h3>Kopi Senja</h3>
+            <ul class="project-tech" aria-label="Teknologi proyek">
+              <li><img src="img/logo-html.svg" alt="" width="18" height="18"><span>HTML</span></li>
+              <li><img src="img/logo-css.svg" alt="" width="18" height="18"><span>CSS</span></li>
+              <li><img src="img/logo-github.svg" alt="" width="18" height="18"><span>GitHub</span></li>
+            </ul>
+            <a class="project-link" href="../project2/index.html">Lihat proyek →</a>
+          </section>
+        </li>
+        <li class="project-card">
+          <a class="project-preview" href="#lightbox-tugas" aria-label="Perbesar mockup Ruang Tugas">
+            <img class="project-image" src="img/project-tugas.svg" alt="Mockup aplikasi pengelola tugas" width="640" height="420" loading="lazy">
+          </a>
+          <section class="project-content">
+            <h3>Ruang Tugas</h3>
+            <ul class="project-tech" aria-label="Teknologi proyek">
+              <li><img src="img/logo-html.svg" alt="" width="18" height="18"><span>HTML</span></li>
+              <li><img src="img/logo-css.svg" alt="" width="18" height="18"><span>CSS</span></li>
+              <li><img src="img/logo-github.svg" alt="" width="18" height="18"><span>GitHub</span></li>
+            </ul>
+            <a class="project-link" href="img/project-tugas.svg">Lihat mockup →</a>
+          </section>
+        </li>
+        <li class="project-card">
+          <a class="project-preview" href="#lightbox-kampung" aria-label="Perbesar mockup Kampung Hijau">
+            <img class="project-image" src="img/project-kampung.svg" alt="Mockup website kegiatan Kampung Hijau" width="640" height="420" loading="lazy">
+          </a>
+          <section class="project-content">
+            <h3>Kampung Hijau</h3>
+            <ul class="project-tech" aria-label="Teknologi proyek">
+              <li><img src="img/logo-html.svg" alt="" width="18" height="18"><span>HTML</span></li>
+              <li><img src="img/logo-css.svg" alt="" width="18" height="18"><span>CSS</span></li>
+              <li><img src="img/logo-github.svg" alt="" width="18" height="18"><span>GitHub</span></li>
+            </ul>
+            <a class="project-link" href="img/project-kampung.svg">Lihat mockup →</a>
+          </section>
         </li>
       </ul>
-
+      <section class="project-lightbox" id="lightbox-kopi" aria-label="Pratinjau Kopi Senja">
+        <a class="lightbox-backdrop" href="#proyek" aria-label="Tutup lightbox"></a>
+        <figure class="lightbox-content">
+          <a class="lightbox-close" href="#proyek" aria-label="Tutup lightbox">×</a>
+          <img class="lightbox-image" src="img/project-kopi.svg" alt="Mockup website kedai Kopi Senja">
+          <figcaption class="lightbox-caption">Kopi Senja</figcaption>
+        </figure>
+      </section>
+      <section class="project-lightbox" id="lightbox-tugas" aria-label="Pratinjau Ruang Tugas">
+        <a class="lightbox-backdrop" href="#proyek" aria-label="Tutup lightbox"></a>
+        <figure class="lightbox-content">
+          <a class="lightbox-close" href="#proyek" aria-label="Tutup lightbox">×</a>
+          <img class="lightbox-image" src="img/project-tugas.svg" alt="Mockup aplikasi pengelola tugas">
+          <figcaption class="lightbox-caption">Ruang Tugas</figcaption>
+        </figure>
+      </section>
+      <section class="project-lightbox" id="lightbox-kampung" aria-label="Pratinjau Kampung Hijau">
+        <a class="lightbox-backdrop" href="#proyek" aria-label="Tutup lightbox"></a>
+        <figure class="lightbox-content">
+          <a class="lightbox-close" href="#proyek" aria-label="Tutup lightbox">×</a>
+          <img class="lightbox-image" src="img/project-kampung.svg" alt="Mockup website kegiatan Kampung Hijau">
+          <figcaption class="lightbox-caption">Kampung Hijau</figcaption>
+        </figure>
+      </section>
+    </section>
+      
       <!--2.4 CONTACT SECTION-->
 
        <section id="Contact" class="content-section"       aria-labelledby="contact-judul">
