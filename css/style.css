@@ -405,3 +405,42 @@ h1{
   font-weight: 700;
   text-align: center;
 }
+
+.contact-panel {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+  background: rgba(15, 23, 42, 0.9);
+  border: 1px solid rgba(226, 232, 240, 0.25);
+  border-radius: 14px;
+  padding: 40px;
+}
+
+.contact-title {
+  color: #f8fafc;
+}
+
+.contact-form {
+  flex: 1 1 420px;
+}
+
+.form-label {
+  display: block;
+  font-weight: 700;
+  margin-top: 12px;
+}
+
+.form-control {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #dde2e8;
+  border-radius: 5px;
+  font: inherit;
+  color: #1f2a38;
+}
+
+.form-submit {
+  margin-top: 12px;
+}
+
+
