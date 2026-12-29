@@ -4,6 +4,11 @@
   box-sizing: border-box;
 }
 
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
 body{
   position: relative;
   isolation: isolate;
@@ -183,9 +188,11 @@ h1{
 }
 
 .section-title {
+  font-family: "Space Grotesk", Inter, Arial, sans-serif;
   font-size:55px;
   line-height: 1.15;
   color: #f8fafc;
+  margin-bottom: 15px;
 }
 
 .about-grid {
@@ -218,8 +225,7 @@ h1{
 }
 
 .skills-section {
-  background: rgba(246, 243, 237, 0.96);
-  padding: 82px 16px;
+  padding: 80px 16px;
 }
 
 .skills-section .eyebrow {
@@ -227,7 +233,7 @@ h1{
 }
 
 .skills-section .section-title {
-  color: #13233a;
+  color: #f8fafc;
 }
 
 .skills-section > .eyebrow,
@@ -262,10 +268,10 @@ h1{
 
 .skill-card {
   flex: 1 1 230px;
-  background: #ffffff;
+  background: #0d1424a8;
   border-top: 4px solid #ed9f47;
   padding: 24px;
-  color: #1f2a38;
+  color: #ffff;
 }
 
 .skill-number {
