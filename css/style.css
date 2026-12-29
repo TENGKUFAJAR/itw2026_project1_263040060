@@ -20,70 +20,8 @@ body{
 }
 
 .mobile-menu {
-    display: block;
-    position: relative;
-  }
-
-  .mobile-menu summary {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    padding: 9px 13px;
-    border: 1px solid #dde2e8;
-    border-radius: 8px;
-    background: #ffffff;
-    color: #13233a;
-    font-weight: 700;
-    cursor: pointer;
-    list-style: none;
-  }
-
-  .mobile-menu summary::-webkit-details-marker {
-    display: none;
-  }
-
-  .mobile-menu summary::before {
-    content: "☰";
-    font-size: 18px;
-  }
-
-  .mobile-menu[open] summary::before {
-    content: "×";
-    font-size: 22px;
-  }
-
-  .mobile-menu summary:focus-visible,
-  .mobile-nav-links a:focus-visible {
-    outline: 3px solid #ed9f47;
-    outline-offset: 3px;
-  }
-
-  .mobile-nav-links {
-    position: absolute;
-    top: calc(100% + 10px);
-    right: 0;
-    z-index: 1001;
-    min-width: 190px;
-    padding: 8px;
-    border: 1px solid #dde2e8;
-    border-radius: 10px;
-    background: #ffffff;
-    box-shadow: 0 12px 28px rgb(19 35 58 / 16%);
-    list-style: none;
-  }
-
-  .mobile-nav-links a {
-    display: block;
-    padding: 10px 12px;
-    border-radius: 6px;
-    color: #13233a;
-    font-weight: 700;
-    text-decoration: none;
-  }
-
-  .mobile-nav-links a:hover {
-    background: #f1f5f9;
-  }
+  display: none;
+}
 
 .site-background-video {
   position: fixed;
@@ -148,6 +86,67 @@ body{
   color: #13233a;
   font-weight: 700;
   text-decoration: none;
+}
+
+@media (max-width: 760px) {
+  .nav-links {
+    display: none;
+  }
+
+  .mobile-menu {
+    display: block;
+    position: relative;
+  }
+
+  .mobile-menu summary {
+    width: 44px;
+    height: 44px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    cursor: pointer;
+    list-style: none;
+    border: 1px solid #13233a;
+    border-radius: 8px;
+  }
+
+  .mobile-menu summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .mobile-menu summary span {
+    width: 22px;
+    height: 3px;
+    background: #13233a;
+    border-radius: 3px;
+  }
+
+  .mobile-menu ul {
+    position: absolute;
+    top: calc(100% + 8px);
+    right: 0;
+    width: 220px;
+    list-style: none;
+    padding: 8px;
+    background: #FFF1DC;
+    border: 1px solid #dde2e8;
+    border-radius: 10px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+  }
+
+  .mobile-menu li + li {
+    border-top: 1px solid #dde2e8;
+  }
+
+  .mobile-menu a {
+    display: block;
+    padding: 10px 12px;
+    color: #13233a;
+    font-weight: 700;
+    text-decoration: none;
+  }
 }
 
 h1{
